@@ -7,17 +7,27 @@ This project aims to provide healthy, gluten-free recipes and food products suit
 
 ## Steps:
   1- introduction 
+  
   2- how to prepare gluten-free pastries
+  
   3- gluten damage 
+ 
   4- gluten alternatives
+  
   5- conclusion 
 
 ## collaborators:
+  
   1-kheddaoui ikram 
+  
   2-boukhibar Hasna 
+  
   3-Abdellah zineb
+  
   4-moussaoui ikram 
+  
   5-labani firdaws
+  
   6-chabamouna aya
   
 
